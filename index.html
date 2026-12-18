@@ -1,33 +1,292 @@
 
-<section class="kingdom-section">
-  <h2>ESCOLHA SEU REINO</h2>
-  <p>Onde sua jornada mágica irá começar?</p>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090711">
 
-  <div class="kingdom-container">
+    <title>Magic World RPG | O despertar da magia</title>
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">☘</div>
-      <h3>REINO CLOVER</h3>
-      <p>O reino dos grimórios e dos Cavaleiros Mágicos.</p>
-    </article>
+    <meta name="description" content="Descubra um universo de magia, grimórios e aventuras.">
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♦</div>
-      <h3>REINO DIAMOND</h3>
-      <p>Uma nação conhecida por seu poder militar e magia.</p>
-    </article>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♥</div>
-      <h3>REINO HEART</h3>
-      <p>Uma terra conectada à mana e à natureza.</p>
-    </article>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♠</div>
-      <h3>REINO SPADE</h3>
-      <p>Uma nação marcada por uma história de conflitos.</p>
-    </article>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-  </div>
+<body>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="header">
+
+    <a href="#inicio" class="brand">
+        <span class="brand-symbol">✦</span>
+        <span>MAGIC WORLD</span>
+        <small>ROLEPLAYING ADVENTURE</small>
+    </a>
+
+    <nav class="navigation">
+        <a href="#inicio">Início</a>
+        <a href="#universo">Universo</a>
+        <a href="#grimorios">Grimórios</a>
+        <a href="#aventura">Aventura</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html" class="login-link">Entrar</a>
+        <a href="cadastro.html" class="button button-gold">Criar conta</a>
+    </div>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-background"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span></span>
+            UM NOVO MUNDO ESTÁ DESPERTANDO
+            <span></span>
+        </div>
+
+        <h1>
+            O DESTINO<br>
+            É ESCRITO COM <span>MAGIA.</span>
+        </h1>
+
+        <p>
+            Atravesse reinos desconhecidos, descubra o poder
+            escondido em seu grimório e construa sua própria
+            história em um mundo de magia e aventuras.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="cadastro.html" class="button button-gold">
+                INICIAR JORNADA
+                <span>→</span>
+            </a>
+
+            <a href="#universo" class="button button-outline">
+                EXPLORAR UNIVERSO
+            </a>
+        </div>
+
+        <div class="hero-status">
+            <span class="status-dot"></span>
+            UNIVERSO EM DESENVOLVIMENTO
+        </div>
+
+    </div>
+
+    <div class="floating-grimoire" aria-hidden="true">
+
+        <svg viewBox="0 0 220 270" class="grimoire-svg">
+            <defs>
+                <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#573b8c"/>
+                    <stop offset="100%" stop-color="#171022"/>
+                </linearGradient>
+                <filter id="glow">
+                    <feGaussianBlur stdDeviation="5" result="blur"/>
+                    <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+            </defs>
+
+            <path d="M35 35 Q110 12 188 38 L188 232 Q110 207 35 238 Z"
+                  fill="#090711" stroke="#c69b51" stroke-width="4"/>
+
+            <path d="M35 35 Q110 12 188 38 L188 232 Q110 207 35 238 Z"
+                  fill="url(#cover)" stroke="#9e7439" stroke-width="2"/>
+
+            <path d="M50 51 L173 50 L173 216 L50 222 Z"
+                  fill="none" stroke="#d9b66d" stroke-width="2"/>
+
+            <path d="M110 72 L137 119 L110 165 L83 119 Z"
+                  fill="none" stroke="#e2bf79" stroke-width="3"/>
+
+            <circle cx="110" cy="119" r="17"
+                    fill="#b38aff" filter="url(#glow)"/>
+
+            <path d="M110 96 L110 142 M87 119 L133 119"
+                  stroke="#f4d99b" stroke-width="2"/>
+
+            <path d="M50 51 L64 66 M173 50 L159 66
+                     M50 222 L64 207 M173 216 L159 203"
+                  stroke="#d9b66d" stroke-width="3"/>
+
+            <path d="M110 24 L110 7 M110 245 L110 262"
+                  stroke="#d9b66d" stroke-width="2"/>
+
+        </svg>
+
+        <div class="book-aura"></div>
+    </div>
+
+    <div class="flying-mage" aria-hidden="true">
+
+        <svg viewBox="0 0 300 150" class="mage-svg">
+            <path d="M55 111 Q145 84 260 112"
+                  fill="none" stroke="#a77b42" stroke-width="5"
+                  stroke-linecap="round"/>
+
+            <path d="M130 63 Q100 90 95 126 Q144 109 178 91 Z"
+                  fill="#271a43" stroke="#a88ad0" stroke-width="2"/>
+
+            <circle cx="143" cy="43" r="13" fill="#d7b58d"/>
+
+            <path d="M130 42 Q133 17 157 28 L164 47 L151 39 Z"
+                  fill="#21152d"/>
+
+            <path d="M131 58 L153 57 L168 91 L125 93 Z"
+                  fill="#38245d"/>
+
+            <path d="M154 65 L191 80"
+                  stroke="#d7b58d" stroke-width="7"
+                  stroke-linecap="round"/>
+
+            <path d="M115 91 L84 108"
+                  stroke="#d7b58d" stroke-width="6"
+                  stroke-linecap="round"/>
+
+            <path d="M80 103 Q64 89 48 101 L62 116 Z"
+                  fill="#8d6335"/>
+
+            <path d="M60 110 L30 123"
+                  stroke="#c69b51" stroke-width="3"/>
+
+        </svg>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>DESCUBRA</span>
+        <div></div>
+        <span>EVOLUA</span>
+        <div></div>
+        <span>CONQUISTE</span>
+    </div>
+
 </section>
+
+<section class="universe section" id="universo">
+
+    <div class="section-heading">
+        <span class="eyebrow">ALÉM DO CONHECIDO</span>
+        <h2>UM UNIVERSO <span>DE POSSIBILIDADES</span></h2>
+        <p>Existem histórias esperando para serem descobertas.</p>
+    </div>
+
+    <div class="universe-grid">
+
+        <article class="feature-card">
+            <div class="feature-number">01</div>
+            <div class="feature-icon">✧</div>
+            <h3>Reinos mágicos</h3>
+            <p>Explore regiões, cidades e territórios misteriosos.</p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-number">02</div>
+            <div class="feature-icon">◇</div>
+            <h3>Poderes arcanos</h3>
+            <p>Descubra diferentes afinidades e desenvolva suas habilidades.</p>
+        </article>
+
+        <article class="feature-card">
+            <div class="feature-number">03</div>
+            <div class="feature-icon">⚔</div>
+            <h3>Grandes jornadas</h3>
+            <p>Enfrente desafios e construa sua reputação.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="grimoires section" id="grimorios">
+
+    <div class="section-heading">
+        <span class="eyebrow">O LIVRO DO SEU DESTINO</span>
+        <h2>OS <span>GRIMÓRIOS</span></h2>
+        <p>Um símbolo. Um poder. Uma jornada.</p>
+    </div>
+
+    <div class="grimoire-showcase">
+
+        <article class="grimoire-item">
+            <div class="grimoire-placeholder purple-book">
+                <div class="book-emblem">✧</div>
+                <div class="book-title">ARCANUM</div>
+            </div>
+            <h3>Grimório Arcano</h3>
+            <p>O conhecimento das artes mágicas.</p>
+        </article>
+
+        <article class="grimoire-item">
+            <div class="grimoire-placeholder green-book">
+                <div class="book-emblem">❖</div>
+                <div class="book-title">NATURA</div>
+            </div>
+            <h3>Grimório Natural</h3>
+            <p>A conexão com as forças naturais.</p>
+        </article>
+
+        <article class="grimoire-item">
+            <div class="grimoire-placeholder red-book">
+                <div class="book-emblem">✥</div>
+                <div class="book-title">IGNIS</div>
+            </div>
+            <h3>Grimório Ancestral</h3>
+            <p>Segredos de antigas gerações.</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="adventure section" id="aventura">
+
+    <span class="eyebrow">SUA HISTÓRIA COMEÇA AGORA</span>
+
+    <h2>SEU DESTINO<br>AINDA NÃO FOI <span>ESCRITO.</span></h2>
+
+    <p>Prepare-se para descobrir o que existe além dos limites do seu mundo.</p>
+
+    <a href="cadastro.html" class="button button-gold">
+        CRIAR MINHA CONTA →
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-brand">MAGIC WORLD RPG</div>
+    <p>Um universo em construção. Uma história para escrever.</p>
+    <small>© 2026 MAGIC WORLD RPG — PROJETO EM DESENVOLVIMENTO</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
