@@ -1,33 +1,53 @@
 
-<section class="kingdom-section">
-  <h2>ESCOLHA SEU REINO</h2>
-  <p>Onde sua jornada mágica irá começar?</p>
+.kingdom-section {
+  padding: 80px 6%;
+  text-align: center;
+}
 
-  <div class="kingdom-container">
+.kingdom-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">☘</div>
-      <h3>REINO CLOVER</h3>
-      <p>O reino dos grimórios e dos Cavaleiros Mágicos.</p>
-    </article>
+.kingdom-card {
+  padding: 35px 18px;
+  background: linear-gradient(145deg, #211a30, #0d0b15);
+  border: 1px solid #a88b58;
+  border-radius: 12px;
+  transition: .3s;
+}
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♦</div>
-      <h3>REINO DIAMOND</h3>
-      <p>Uma nação conhecida por seu poder militar e magia.</p>
-    </article>
+.kingdom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #d9b56b55;
+}
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♥</div>
-      <h3>REINO HEART</h3>
-      <p>Uma terra conectada à mana e à natureza.</p>
-    </article>
+.kingdom-symbol {
+  font-size: 65px;
+  color: #e4c47e;
+  text-shadow: 0 0 20px #d9b56b88;
+}
 
-    <article class="kingdom-card">
-      <div class="kingdom-symbol">♠</div>
-      <h3>REINO SPADE</h3>
-      <p>Uma nação marcada por uma história de conflitos.</p>
-    </article>
+.kingdom-card h3 {
+  color: #f3d28b;
+  font-size: 19px;
+}
 
-  </div>
-</section>
+.kingdom-card p {
+  color: #c5b9ad;
+  line-height: 1.6;
+}
+
+@media(max-width: 800px) {
+  .kingdom-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 480px) {
+  .kingdom-container {
+    grid-template-columns: 1fr;
+  }
+}
