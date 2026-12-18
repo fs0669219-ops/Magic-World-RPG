@@ -176,3 +176,156 @@ footer {
         padding: 60px 7%;
     }
 }
+
+
+/* UNIVERSO MÁGICO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+.magic-effects {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.flying-book {
+    position: absolute;
+    right: 18%;
+    top: 25%;
+    font-size: 75px;
+    animation: bookFloat 5s ease-in-out infinite;
+    filter: drop-shadow(0 0 22px #b47aff);
+}
+
+.flying-wizard {
+    position: absolute;
+    right: -200px;
+    top: 18%;
+    font-size: 55px;
+    white-space: nowrap;
+    animation: wizardFlight 16s linear infinite;
+}
+
+@keyframes bookFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-12deg);
+    }
+    50% {
+        transform: translateY(-45px) rotate(12deg);
+    }
+}
+
+@keyframes wizardFlight {
+    0% {
+        transform: translateX(0) translateY(0);
+    }
+    50% {
+        transform: translateX(-65vw) translateY(-45px);
+    }
+    100% {
+        transform: translateX(-130vw) translateY(10px);
+    }
+}
+
+.magic-orb {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #d6a5ff;
+    box-shadow: 0 0 20px 5px #a64dff;
+    animation: orbGlow 3s infinite alternate;
+}
+
+.orb-one {
+    top: 35%;
+    left: 70%;
+}
+
+.orb-two {
+    top: 70%;
+    left: 85%;
+}
+
+@keyframes orbGlow {
+    from {
+        opacity: .2;
+        transform: scale(.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+/* GALERIA DE GRIMÓRIOS */
+
+.grimoire-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.grimoire-card {
+    background: linear-gradient(145deg, #21182e, #110d19);
+    border: 1px solid #9c753b55;
+    padding: 35px 20px;
+    text-align: center;
+    transition: .4s;
+}
+
+.grimoire-card:hover {
+    transform: translateY(-10px);
+    border-color: #d6ad63;
+    box-shadow: 0 10px 35px #a46bff22;
+}
+
+.book-art {
+    font-size: 75px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 15px #a46bff66);
+}
+
+.grimoire-card h3 {
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    margin-bottom: 12px;
+}
+
+.grimoire-card p {
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .grimoire-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .flying-book {
+        right: 10%;
+        top: 65%;
+        font-size: 50px;
+    }
+
+    .flying-wizard {
+        font-size: 38px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flying-book,
+    .flying-wizard,
+    .magic-orb {
+        animation: none;
+    }
+}
